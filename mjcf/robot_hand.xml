@@ -1,5 +1,5 @@
 <?xml version='1.0' encoding='utf-8'?>
-<mujoco model="rp1">
+<mujoco model="robot">
   <compiler angle="radian" meshdir="../" autolimits="true" eulerseq="zyx" balanceinertia="true" />
   <option timestep="0.005" integrator="implicitfast" iterations="100" solver="Newton" gravity="0 0 -9.81">
     <flag frictionloss="enable" />
